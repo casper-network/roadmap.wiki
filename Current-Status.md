@@ -27,27 +27,27 @@ Casper Network started on March 31th. Current [status on cpsr.live](https://cspr
 Performance, hardening, and production engineering work.
 
 #### Highway
-* Exclude inactive validators from the leader sequence.
+* [Redesign Synchronizer](https://github.com/casper-network/casper-node/issues/1426).
 
 #### Node - Rust
-* Authenticate with validator key when connecting.
-* Integration test with equivocation and upgrade.
+* [Block Proposer Must Check Deploy Hashes Back to the Last TTL](https://github.com/casper-network/casper-node/issues/1421)
+* [Separate transfers and other deploys in the block proposer](https://github.com/casper-network/casper-node/issues/1422)
 
 
 #### Test and SRE
 * Support the network and release.
-* NCTL: shutdown validator node during wasm deployment.
+* NCTL: extension and support.
 
 #### Ecosystem
 * Exchanges integration support.
 * [GoLang SDK](https://github.com/casper-ecosystem/casper-golang-sdk) support
-* JS SDK: Implement CLValue json serialization.
+* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): Prepare new release for public review.
 * Casper Signer UI/UX enhancements.
 * Casper course slides and recordings.
 
 #### Economics Research
-* Formulate (and calculate) platform welfare measures.
-* Investigate joint uses of spot and forward markets.
+* Investigate/fix host-function-metrics failure.
+* Write up basic robustness metrics and binomial calculations.
 
 #### Contract Runtime
 * Quantstamp audit remediation.
@@ -58,7 +58,7 @@ Performance, hardening, and production engineering work.
 
 
 ## Governance Status
-* We have adopted a Casper Enhancement Proposal (CEP) process to vet and accept important features and changes. Details of the process can be found here https://github.com/CasperLabs/ceps. 
+* We have adopted a Casper Enhancement Proposal [CEP](https://github.com/casper-network/ceps) process to vet and accept important features and changes. Details of the process can be found here https://github.com/CasperLabs/ceps. 
 * Meetings are Tuesday mornings @ 9 am PT. 
 * Meetings are available on YouTube.
 * Zoom Link: https://casperlabs.zoom.us/j/488766416 & live streamed on YouTube.

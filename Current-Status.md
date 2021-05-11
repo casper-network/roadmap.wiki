@@ -5,7 +5,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is working on _first_ weekly sprint of **1.3.0** release cycle (**Sprint 13.4**). Release 1.3.0 marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is working on _first_ weekly sprint of **1.3.0** release cycle. Release 1.3.0 marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
 The goal of 1.3.0 release is to prepare a patch for **casper network** with the third round of sustainability features:
 

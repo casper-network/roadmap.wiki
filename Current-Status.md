@@ -42,16 +42,15 @@ Performance, hardening, and production engineering work.
 * Exchanges integration support.
 * [GoLang SDK](https://github.com/casper-ecosystem/casper-golang-sdk) support
 * [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): Prepare new release for public review.
-* Casper Signer UI/UX enhancements.
+* Casper Signer UI/UX enhancements and Quantstamp audit remediation.
 * Casper course slides and recordings.
-
-#### Economics Research
-* Investigate/fix host-function-metrics failure.
-* Write up basic robustness metrics and binomial calculations.
 
 #### Contract Runtime
 * Quantstamp audit remediation.
 
+#### Economics Research
+* Investigate/fix host-function-metrics failure.
+* Write up basic robustness metrics and binomial calculations.
 
 ### Team & Company Update
 * The zoom meeting id is [https://casperlabs.zoom.us/j/924713678](https://casperlabs.zoom.us/j/924713678).

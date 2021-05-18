@@ -47,7 +47,7 @@ Performance, hardening, and production engineering work.
 
 #### Contract Runtime
 * Quantstamp audit remediation.
-* (Local keys)[https://github.com/casper-network/casper-node/issues/1420]
+* [Local keys](https://github.com/casper-network/casper-node/issues/1420)
 
 #### Economics Research
 * Investigate/fix host-function-metrics failure.

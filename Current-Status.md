@@ -19,7 +19,7 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cpsr.live](https://cspr.live) for casper **Block Height: 61,522** with **72 Validators** and **3,594,977,445 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 61,522** with **72 Validators** and **3,594,977,445 total stake bonded**
 
 
 ## Current Focus

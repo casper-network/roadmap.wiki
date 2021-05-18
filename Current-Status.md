@@ -5,9 +5,9 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is working on _first_ weekly sprint of **1.3.0** release cycle. Release 1.3.0 marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is working on _second_ weekly sprint of **1.3.x** release cycle. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
-The goal of 1.3.0 release is to prepare a patch for **casper network** with the third round of sustainability features:
+The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
 
 * Context state improvements 
 * Network stability enhancements
@@ -15,11 +15,11 @@ The goal of 1.3.0 release is to prepare a patch for **casper network** with the 
 * Event stream enhancements
 
 ## Release
-[Tag v1.1.1](https://github.com/casper-network/casper-node/releases/tag/v1.1.1) with Rust node was cut on 19 April 2021. 
+[Tag v1.1.2](https://github.com/casper-network/casper-node/releases/tag/v1.1.2) with Rust node was cut on the 13th of May 2021. 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cpsr.live](https://cspr.live) for casper **Block Height: 52348** with **53 Validators**
+Casper Network started on March 31th. Current [status on cpsr.live](https://cspr.live) for casper **Block Height: 61,522** with **72 Validators** and **3,594,977,445 total stake bonded**
 
 
 ## Current Focus
@@ -28,11 +28,11 @@ Performance, hardening, and production engineering work.
 
 #### Highway
 * [Redesign Synchronizer](https://github.com/casper-network/casper-node/issues/1426).
+* [Implement CEP 48: New synchronizer](https://github.com/casper-network/casper-node/issues/1448)
 
 #### Node - Rust
-* [Block Proposer Must Check Deploy Hashes Back to the Last TTL](https://github.com/casper-network/casper-node/issues/1421)
-* [Separate transfers and other deploys in the block proposer](https://github.com/casper-network/casper-node/issues/1422)
-
+* [Move finality signatures to a separate event stream](https://github.com/casper-network/casper-node/issues/1452)
+* [Investigate and possibly fix large overhead in network serialization](https://github.com/casper-network/casper-node/issues/1451)
 
 #### Test and SRE
 * Support the network and release.
@@ -41,12 +41,13 @@ Performance, hardening, and production engineering work.
 #### Ecosystem
 * Exchanges integration support.
 * [GoLang SDK](https://github.com/casper-ecosystem/casper-golang-sdk) support
-* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): Prepare new release for public review.
+* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): [Cummunity PR up for review](https://github.com/casper-ecosystem/casper-client-sdk/issues/43)
 * Casper Signer UI/UX enhancements and Quantstamp audit remediation.
 * Casper course slides and recordings.
 
 #### Contract Runtime
 * Quantstamp audit remediation.
+* (Local keys)[https://github.com/casper-network/casper-node/issues/1420]
 
 #### Economics Research
 * Investigate/fix host-function-metrics failure.

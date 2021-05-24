@@ -5,7 +5,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is wrapping up the _second_ weekly sprint of **1.3.x** release cycle. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is wrapping up the _second_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
 The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
 
@@ -18,7 +18,7 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 * [Tag v1.1.2](https://github.com/casper-network/casper-node/releases/tag/v1.1.2) with Rust node was cut on the 13th of May 2021.
 * V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021
 * V1.2.0 upgrade to Mainnet is on schedule to be activated on 28th of May 2021, the technical release notes are now available at - 
-  https://medium.com/casper-association/technical-release-notes-and-changelog-for-1-2-0-26bbe921ab51 
+  [Release notes 1.2.0](https://medium.com/casper-association/technical-release-notes-and-changelog-for-1-2-0-26bbe921ab51) 
 
 
 ## Mainnet - Casper Network

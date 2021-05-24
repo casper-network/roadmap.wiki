@@ -15,9 +15,10 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 * Event stream enhancements
 
 ## Release
-[Tag v1.1.2](https://github.com/casper-network/casper-node/releases/tag/v1.1.2) with Rust node was cut on the 13th of May 2021.
-V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021
-V1.2.0 upgrade to Mainnet is on schedule to be activated on 28th of May 2021, the technical release notes are now available at - https://medium.com/casper-association/technical-release-notes-and-changelog-for-1-2-0-26bbe921ab51 
+* [Tag v1.1.2](https://github.com/casper-network/casper-node/releases/tag/v1.1.2) with Rust node was cut on the 13th of May 2021.
+* V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021
+* V1.2.0 upgrade to Mainnet is on schedule to be activated on 28th of May 2021, the technical release notes are now available at - 
+  https://medium.com/casper-association/technical-release-notes-and-changelog-for-1-2-0-26bbe921ab51 
 
 
 ## Mainnet - Casper Network

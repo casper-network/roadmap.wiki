@@ -44,7 +44,7 @@ Performance, hardening, and production engineering work.
 #### Ecosystem
 * Exchanges integration support.
 * [GoLang SDK](https://github.com/casper-ecosystem/casper-golang-sdk) support
-* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): [C0mmunity PR up for review](https://github.com/casper-ecosystem/casper-client-sdk/issues/43)
+* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): [Community PR up for review](https://github.com/casper-ecosystem/casper-client-sdk/issues/43)
 * Casper Signer UI/UX enhancements and Quantstamp audit remediation.
 * Casper course slides and recordings.
 
@@ -53,6 +53,7 @@ Performance, hardening, and production engineering work.
 * [Local keys](https://github.com/casper-network/casper-node/issues/1420)
 
 #### Economics Research
+* Refresh host-function-metrics contract
 * Investigate/fix host-function-metrics failure.
 * Write up basic robustness metrics and binomial calculations.
 

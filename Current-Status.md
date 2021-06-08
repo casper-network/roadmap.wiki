@@ -52,7 +52,8 @@ Performance, hardening, and production engineering work.
 * [Local keys](https://github.com/casper-network/casper-node/issues/1420)
 
 #### Economics Research
-* Refresh host-function-metrics contract
+* Continued work on gas costs accounting.
+* Assisting BitGo with gas cost estimates.
 
 
 #### DEVxDAO Update

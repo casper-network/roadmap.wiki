@@ -5,7 +5,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is wrapping up the _third_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is wrapping up the _fourth_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
 The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
 
@@ -22,7 +22,7 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 79,948** with **78 Validators** and **3,608,932,153 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 89,024** with **82 Validators** and **3,655,646,579 total stake bonded**
 
 
 ## Current Focus
@@ -34,8 +34,8 @@ Performance, hardening, and production engineering work.
 * [Implement CEP 48: New synchronizer](https://github.com/casper-network/casper-node/issues/1448)
 
 #### Node - Rust
-* [Move finality signatures to a separate event stream](https://github.com/casper-network/casper-node/issues/1452)
-* [Investigate and possibly fix large overhead in network serialization](https://github.com/casper-network/casper-node/issues/1451)
+* [Use different namespaces for different networks](https://github.com/casper-network/casper-node/issues/1424)
+* [Enhance deploy acceptor to validate associated keys ](https://github.com/casper-network/casper-node/issues/1441)
 
 #### Test and SRE
 * Support the network and release.
@@ -43,8 +43,7 @@ Performance, hardening, and production engineering work.
 
 #### Ecosystem
 * Exchanges integration support.
-* [GoLang SDK](https://github.com/casper-ecosystem/casper-golang-sdk) support
-* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): [Community PR up for review](https://github.com/casper-ecosystem/casper-client-sdk/issues/43)
+* [JS SDK](https://github.com/casper-ecosystem/casper-client-sdk): [Community PR with 1.5.0 up for review](https://github.com/casper-ecosystem/casper-client-sdk/issues/43)
 * Casper Signer UI/UX enhancements and Quantstamp audit remediation.
 * Casper course slides and recordings.
 
@@ -54,8 +53,12 @@ Performance, hardening, and production engineering work.
 
 #### Economics Research
 * Refresh host-function-metrics contract
-* Investigate/fix host-function-metrics failure.
-* Write up basic robustness metrics and binomial calculations.
+
+
+#### DEVxDAO Update
+* https://www.devxdao.com/
+* Community meetings are Tuesday morning @ 10 am PT.
+* Meeting link: https://jitsi.devdao.ch/dao
 
 ### Team & Company Update
 * The zoom meeting id is [https://casperlabs.zoom.us/j/924713678](https://casperlabs.zoom.us/j/924713678).

@@ -61,6 +61,11 @@ Performance, hardening, and production engineering work.
 * Community meetings are Tuesday morning @ 10 am PT.
 * Meeting link: https://jitsi.devdao.ch/dao
 
+### Community projects
+* https://cspr.live/
+* https://casperstats.io/
+* https://csprstats.com/
+
 ### Team & Company Update
 * The zoom meeting id is [https://casperlabs.zoom.us/j/924713678](https://casperlabs.zoom.us/j/924713678).
 

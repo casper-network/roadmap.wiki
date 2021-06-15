@@ -5,7 +5,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is wrapping up the _fourth_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is wrapping up the _fifth_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
 The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
 
@@ -22,7 +22,7 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 89,024** with **82 Validators** and **3,655,646,579 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 98,270** with **87 Validators** and **3,708,887,647 total stake bonded**
 
 
 ## Current Focus
@@ -30,11 +30,11 @@ Casper Network started on March 31th. Current [status on cspr.live](https://cspr
 Performance, hardening, and production engineering work.
 
 #### Highway
-* [Redesign Synchronizer](https://github.com/casper-network/casper-node/issues/1426).
+* [Design compressed sequence number diff-based panoramas.](https://github.com/casper-network/casper-node/issues/1527).
 * [Implement CEP 48: New synchronizer](https://github.com/casper-network/casper-node/issues/1448)
 
 #### Node - Rust
-* [Use different namespaces for different networks](https://github.com/casper-network/casper-node/issues/1424)
+* [Fix SSE server tests](https://github.com/casper-network/casper-node/issues/1591)
 * [Enhance deploy acceptor to validate associated keys ](https://github.com/casper-network/casper-node/issues/1441)
 
 #### Test and SRE

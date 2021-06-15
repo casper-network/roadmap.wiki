@@ -53,7 +53,7 @@ Performance, hardening, and production engineering work.
 
 #### Economics Research
 * Continued work on gas costs accounting.
-* Assisting BitGo with gas cost estimates.
+* Overview of auction format choice.
 
 
 #### DEVxDAO Update

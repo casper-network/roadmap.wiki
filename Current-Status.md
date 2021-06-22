@@ -53,7 +53,7 @@ Performance, hardening, and production engineering work.
 
 #### Economics Research
 * Continued work on gas costs accounting.
-* Overview of auction format choice.
+* Calculate counterfactual staking rewards.
 
 
 #### DEVxDAO Update

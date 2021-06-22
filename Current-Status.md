@@ -54,7 +54,7 @@ Performance, hardening, and production engineering work.
 #### Economics Research
 * Continued work on gas costs accounting.
 * Calculate counterfactual staking rewards.
-* MetaCask: Overview of auction format choice.
+* Overview of auction format choice.
 
 
 #### DEVxDAO Update

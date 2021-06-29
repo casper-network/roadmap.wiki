@@ -52,8 +52,7 @@ Performance, hardening, and production engineering work.
 * [Local keys](https://github.com/casper-network/casper-node/issues/1420)
 
 #### Economics Research
-* Auction design
-* Calculate counterfactual staking rewards.
+* Auction design + Gas cost pipeline rework.
 * Refresh host-function-metrics contract.
 
 

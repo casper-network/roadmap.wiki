@@ -44,7 +44,7 @@ Performance, hardening, and production engineering work.
 #### Ecosystem
 * Exchanges integration support.
 * JS SDK: 2.0.0 and 1.4.1 versions released
-* Casper Signer UI/UX enhancements.
+* Casper Signer UI/UX enhancements.[Release candidate 1.3 available for tests](https://github.com/casper-ecosystem/signer/pull/109)
 * Casper course slides and recordings.
 
 #### Contract Runtime

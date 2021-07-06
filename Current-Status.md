@@ -5,7 +5,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is wrapping up the _seventh_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team is wrapping up the _eight_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
 The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
 
@@ -22,7 +22,7 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 116,681** with **100 Validators** and **4,044,981,601 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 125,972** with **100 Validators** and **3,958,967,629 total stake bonded**
 
 
 ## Current Focus
@@ -30,11 +30,11 @@ Casper Network started on March 31th. Current [status on cspr.live](https://cspr
 Performance, hardening, and production engineering work.
 
 #### Highway
-* [Re-enable banning equivocators.](https://github.com/casper-network/casper-node/issues/1520).
+* [Equivocators are remembered for one unbonding period.](https://github.com/casper-network/casper-node/issues/1538).
 * [Implement CEP 48: New synchronizer](https://github.com/casper-network/casper-node/issues/1448)
 
 #### Node - Rust
-* [Add logic for finalizing blocks with finality signatures](https://github.com/casper-network/casper-node/issues/1490)
+* [Avoid duplicate events in event stream](https://github.com/casper-network/casper-node/issues/1648)
 * [Enhance deploy acceptor to validate associated keys ](https://github.com/casper-network/casper-node/issues/1441)
 
 #### Test and SRE
@@ -43,7 +43,6 @@ Performance, hardening, and production engineering work.
 
 #### Ecosystem
 * Exchanges integration support.
-* JS SDK: 2.0.0 and 1.4.1 versions released
 * Casper Signer UI/UX enhancements.[Release candidate 1.3 available for tests](https://github.com/casper-ecosystem/signer/pull/109)
 * Casper course slides and recordings.
 
@@ -52,12 +51,13 @@ Performance, hardening, and production engineering work.
 * [Local keys](https://github.com/casper-network/casper-node/issues/1420)
 
 #### Economics Research
-* Auction design + Gas cost pipeline rework.
-* Refresh host-function-metrics contract.
+* Auction spec + prototype.
+* Gas cost pipeline rework.
 
 
 #### DEVxDAO Update
 * https://www.devxdao.com/
+* [Grants list](https://viewer.devxdao.com/)
 * Community meetings are Tuesday morning @ 10 am PT.
 * Meeting link: https://jitsi.devdao.ch/dao
 

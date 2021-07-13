@@ -4,13 +4,10 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * This update is available on YouTube at: https://youtu.be/dnSX7cel8N8
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
-## Execution
-The team has started the _first_ sprint of **1.4.x** release cycle.
 
-In parallel, we have entered the integration testing phase of 1.3.
+## Current work and release 1.4.0
 
-[Detailed information about 1.3.0 release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
-
+The team has started the _first_ sprint of **1.4.x** release cycle. In parallel, we are finalizing 1.3.0 upgrade.
 
 Release 1.4.x marks the fourth major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
@@ -21,10 +18,13 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 * Event stream enhancements
 * Brand new developer experience
 
-Detailed release plan available publicly on Gitub: https://github.com/casper-network/roadmap/wiki/2021-Q4-Release-plan
-We are waiting for your feedback: https://github.com/casper-network/roadmap/discussions/23
+### Detailed release plan
+* Document available on Gitub: https://github.com/casper-network/roadmap/wiki/2021-Q4-Release-plan
+* We are waiting for your feedback: https://github.com/casper-network/roadmap/discussions/23
 
-## Release
+
+## Previous releases
+* [Detailed information about 1.3.0 release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
 * [Tag v1.2.0](https://github.com/casper-network/casper-node/releases/tag/v1.2.0) with Rust node was cut on the 13th of May 2021.
 * V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021
 * V1.2.0 upgrade to Mainnet has been successfully activated as of 28th of May 2021, the technical release notes are now available at - 

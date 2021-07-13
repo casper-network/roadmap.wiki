@@ -16,18 +16,18 @@ The goal is to patch Mainnet with the fourth round of sustainability features:
 ## Detailed Overview
 
 ### Node
-- https://github.com/casper-network/roadmap/issues/19 downstream dep for SRE
-- https://github.com/casper-network/roadmap/issues/7
-- https://github.com/casper-network/roadmap/issues/16 changes in the fetcher
-- https://github.com/casper-network/roadmap/issues/20 tests, change the order of the checks
+- [Fast Sync](https://github.com/casper-network/roadmap/issues/16)
+- [Event stream enhancements](https://github.com/casper-network/roadmap/issues/7)
+- [Malicious node(s) strategy](https://github.com/casper-network/roadmap/issues/19)
+- [Deploy acceptor](https://github.com/casper-network/roadmap/issues/20)
 
 ### Execution Engine
-- https://github.com/casper-network/roadmap/issues/16 spike created in Gov
+- [Fast Sync](https://github.com/casper-network/roadmap/issues/16)
 - Account Unification (Design)
 - Tech Debt work
 
 ### Protocol
-- https://github.com/casper-network/roadmap/issues/12
+- [Optimize Consensus memory usage](https://github.com/casper-network/roadmap/issues/12)
 - Finality signatures improvements
 
 ### SRE
@@ -37,13 +37,12 @@ The goal is to patch Mainnet with the fourth round of sustainability features:
 
 ### Ecosystem
 
-- https://github.com/casper-ecosystem/roadmap/issues/11 (design & implementation)
-- https://github.com/casper-ecosystem/roadmap/issues/12
-- https://github.com/casper-ecosystem/roadmap/issues/13 
-- https://github.com/casper-ecosystem/roadmap/issues/2
+- [Light client](https://github.com/casper-ecosystem/roadmap/issues/11) (design & implementation)
+- [JS SDK maintenance](https://github.com/casper-ecosystem/roadmap/issues/13)
+- [Casper Signer UI/UX enhancements](https://github.com/casper-ecosystem/roadmap/issues/2)
 - Signer: Integrate Phishing module
 - Hackathons
-- Adjustment of contracts and tutorials to 1.3 
+- Adjustment of contracts and tutorials to network version 1.3 
 - Developer experience portal & NFT Workflow Doc
 - NFT Base Contracts, Auction Contract 
 - Assembly Script ecosystem push - Upgrades for AssemblyScript 

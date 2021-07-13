@@ -5,14 +5,21 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 * Prior updates are available at: https://www.youtube.com/playlist?list=PL8oWxbJ-csEpezWe5KccTtOm-ZuzJP70O
 
 ## Execution
-The team is wrapping up the _eight_ weekly sprint of **1.3.x** release cycle and entering the integration testing phase. Release 1.3.x marks the third major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+The team has started the _first_ sprint of **1.4.x** release cycle.
 
-The goal of 1.3.x release is to prepare a patch for **casper network** with the third round of sustainability features:
+In parallel, we have entered the integration testing phase of 1.3.
 
-* Context state improvements 
-* Network stability enhancements
-* Deploy processing stabilization
+[Detailed information about 1.3.0 release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
+
+
+Release 1.4.x marks the fourth major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
+
+The goal of 1.4.x release is to prepare a patch for **casper network** with the fourth round of sustainability features:
+
+* Fast sync 
+* NFT support
 * Event stream enhancements
+* Brand new developer experience
 
 ## Release
 * [Tag v1.2.0](https://github.com/casper-network/casper-node/releases/tag/v1.2.0) with Rust node was cut on the 13th of May 2021.
@@ -22,7 +29,8 @@ The goal of 1.3.x release is to prepare a patch for **casper network** with the 
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 125,972** with **100 Validators** and **3,958,967,629 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 135,119
+** with **99 Validators** and **3,877,622,902 total stake bonded**
 
 
 ## Current Focus
@@ -31,28 +39,25 @@ Performance, hardening, and production engineering work.
 
 #### Highway
 * [Equivocators are remembered for one unbonding period.](https://github.com/casper-network/casper-node/issues/1538).
-* [Implement CEP 48: New synchronizer](https://github.com/casper-network/casper-node/issues/1448)
 
 #### Node - Rust
-* [Avoid duplicate events in event stream](https://github.com/casper-network/casper-node/issues/1648)
-* [Enhance deploy acceptor to validate associated keys ](https://github.com/casper-network/casper-node/issues/1441)
+* Fast Sync
 
 #### Test and SRE
 * Support the network and release.
 * NCTL: extension and support.
 
 #### Ecosystem
-* Exchanges integration support.
+* NFT development [CEP 47](https://github.com/casper-network/ceps/blob/cep46_casper_nft_protocol/text/0047-casper-nft-protocol.md).
 * Casper Signer UI/UX enhancements.[Release candidate 1.3 available for tests](https://github.com/casper-ecosystem/signer/pull/109)
 * Casper course slides and recordings.
 
 #### Contract Runtime
-* Quantstamp audit remediation.
-* [Local keys](https://github.com/casper-network/casper-node/issues/1420)
+* [Re-enable banning equivocators](https://github.com/casper-network/casper-node/issues/1520)
 
 #### Economics Research
-* Auction spec + prototype.
-* Gas cost pipeline rework.
+* Implement a prototype generic CEP47 NFT auction.
+* Review of DeFi feasibility.
 
 
 #### DEVxDAO Update

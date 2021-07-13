@@ -21,6 +21,9 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 * Event stream enhancements
 * Brand new developer experience
 
+Detailed release plan available publicly on Gitub: https://github.com/casper-network/roadmap/wiki/2021-Q4-Release-plan
+We are waiting for your feedback: https://github.com/casper-network/roadmap/discussions/23
+
 ## Release
 * [Tag v1.2.0](https://github.com/casper-network/casper-node/releases/tag/v1.2.0) with Rust node was cut on the 13th of May 2021.
 * V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021

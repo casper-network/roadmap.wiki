@@ -7,7 +7,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 
 ## Current work and release 1.4.0
 
-The team has started the _first_ sprint of **1.4.x** release cycle. In parallel, we are finalizing 1.3.0 upgrade.
+The team has is wrapping up the _first_ sprint of **1.4.x** release cycle. In parallel, we are finalizing 1.3.0 upgrade.
 
 Release 1.4.x marks the fourth major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
@@ -25,15 +25,13 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 
 ## Previous releases
 * [Detailed information about 1.3.0 release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
-* [Tag v1.2.0](https://github.com/casper-network/casper-node/releases/tag/v1.2.0) with Rust node was cut on the 13th of May 2021.
-* V1.2.0 upgrade to Testnet has been successfully activated as of 19th of May 2021
-* V1.2.0 upgrade to Mainnet has been successfully activated as of 28th of May 2021, the technical release notes are now available at - 
-  [Release notes 1.2.0](https://medium.com/casper-association/technical-release-notes-and-changelog-for-1-2-0-26bbe921ab51) 
+* [Tag v1.2.1](https://github.com/casper-network/casper-node/releases/tag/v1.2.1) with Rust node was cut on the 17th of July 2021.
+* V1.2.1 upgrade to Mainnet has been successfully activated as of 16th of May 2021
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 135,119
-** with **99 Validators** and **3,877,622,902 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 144,305
+** with **95 Validators** and **5,983,158,229 total stake bonded**
 
 
 ## Current Focus
@@ -60,7 +58,7 @@ Performance, hardening, and production engineering work.
 
 #### Economics Research
 * Implement a prototype generic CEP47 NFT auction.
-* Review of DeFi feasibility.
+* Developing gas & storage pricing models.
 
 
 #### DEVxDAO Update

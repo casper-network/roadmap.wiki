@@ -57,8 +57,10 @@ Performance, hardening, and production engineering work.
 * [Re-enable banning equivocators](https://github.com/casper-network/casper-node/issues/1520)
 
 #### Economics Research
-* Implement a prototype generic CEP47 NFT auction.
+* Testing & improving a prototype generic CEP47 NFT auction.
 * Developing gas & storage pricing models.
+* Beginning to look at the intersection of ZKP and information disclosure models in economics.
+* Developing a simple platform robustness model for a client.
 
 
 #### DEVxDAO Update

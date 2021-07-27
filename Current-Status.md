@@ -7,7 +7,7 @@ https://casperlabs.zoom.us/j/488766416 and live-streamed.
 
 ## Current work and release 1.4.0
 
-The team has is wrapping up the _first_ sprint of **1.4.x** release cycle. In parallel, we are finalizing 1.3.0 upgrade.
+The team has started the _second_ sprint of **1.4.x** release cycle. In parallel, we are finalizing 1.3.x upgrade.
 
 Release 1.4.x marks the fourth major production upgrade of the Casper protocol. The top priority is to keep Mainnet (casper network) and Testnet (capser-test network) stable. 
 
@@ -24,14 +24,14 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 
 
 ## Previous releases
-* [Detailed information about 1.3.0 release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
-* [Tag v1.2.1](https://github.com/casper-network/casper-node/releases/tag/v1.2.1) with Rust node was cut on the 17th of July 2021.
+* [Detailed information about 1.3.x release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
+* [Tag v1.3.1](https://github.com/casper-network/casper-node/releases/tag/v1.3.1) with Rust node was cut on the 25th of July 2021.
 * V1.2.1 upgrade to Mainnet has been successfully activated as of 16th of May 2021
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 144,305
-** with **95 Validators** and **5,983,158,229 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 153,632
+** with **98 Validators** and **6,450,421,440 total stake bonded**
 
 
 ## Current Focus
@@ -39,7 +39,7 @@ Casper Network started on March 31th. Current [status on cspr.live](https://cspr
 Performance, hardening, and production engineering work.
 
 #### Highway
-* [Equivocators are remembered for one unbonding period.](https://github.com/casper-network/casper-node/issues/1538).
+* [Never Return A Block/BlockHeader With Insufficient Finality Signatures To a Fetcher.](https://github.com/casper-network/casper-node/issues/1655).
 
 #### Node - Rust
 * Fast Sync

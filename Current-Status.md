@@ -51,7 +51,7 @@ Performance, hardening, and production engineering work.
 * [NFT design CEP 47](https://github.com/casper-network/ceps/blob/cep46_casper_nft_protocol/text/0047-casper-nft-protocol.md).
 * [NFT implementation](https://github.com/casper-ecosystem/casper-nft-cep47)
 * [NFT js client](https://github.com/casper-ecosystem/casper-cep47-js-client)
-* [JS SDK v2.4.0 available][https://github.com/casper-ecosystem/casper-js-sdk/releases/tag/2.4.0]
+* [JS SDK v2.4.0 available](https://github.com/casper-ecosystem/casper-js-sdk/releases/tag/2.4.0)
 * Casper course slides and recordings.
 
 #### Contract Runtime

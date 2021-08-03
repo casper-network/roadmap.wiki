@@ -25,8 +25,8 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 
 ## Previous releases
 * [Detailed information about 1.3.x release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
-* [Tag v1.3.2](https://github.com/casper-network/casper-node/releases/tag/v1.3.2) with Rust node was cut on the 25th of July 2021.
-* V1.2.1 upgrade to Mainnet has been successfully activated as of 16th of May 2021
+* [Tag v1.3.2](https://github.com/casper-network/casper-node/releases/tag/v1.3.2) with Rust node was cut on the 2nd of August 2021.
+* V1.2.1 upgrade to Mainnet has been successfully activated as of 16th of May 2021.
 
 
 ## Mainnet - Casper Network

@@ -25,21 +25,20 @@ The goal of 1.4.x release is to prepare a patch for **casper network** with the 
 
 ## Previous releases
 * [Detailed information about 1.3.x release on Medium](https://medium.com/casper-association/announcing-version-1-3-of-casper-node-ff7fa57e6d75)
-* [Tag v1.3.1](https://github.com/casper-network/casper-node/releases/tag/v1.3.1) with Rust node was cut on the 25th of July 2021.
+* [Tag v1.3.2](https://github.com/casper-network/casper-node/releases/tag/v1.3.2) with Rust node was cut on the 25th of July 2021.
 * V1.2.1 upgrade to Mainnet has been successfully activated as of 16th of May 2021
 
 
 ## Mainnet - Casper Network
-Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 153,632
-** with **98 Validators** and **6,450,421,440 total stake bonded**
+Casper Network started on March 31th. Current [status on cspr.live](https://cspr.live) for casper **Block Height: 162,864 ** with **95 Validators** and **7,174,559,540 total stake bonded**
 
 
 ## Current Focus
 
 Performance, hardening, and production engineering work.
 
-#### Highway
-* [Never Return A Block/BlockHeader With Insufficient Finality Signatures To a Fetcher.](https://github.com/casper-network/casper-node/issues/1655).
+#### Consensus
+* [CEP: Specify criteria for automatic restart.](https://github.com/casper-network/casper-node/issues/1717).
 
 #### Node - Rust
 * Fast Sync
@@ -49,8 +48,10 @@ Performance, hardening, and production engineering work.
 * NCTL: extension and support.
 
 #### Ecosystem
-* NFT development [CEP 47](https://github.com/casper-network/ceps/blob/cep46_casper_nft_protocol/text/0047-casper-nft-protocol.md).
-* Casper Signer UI/UX enhancements.[Release candidate 1.3 available for tests](https://github.com/casper-ecosystem/signer/pull/109)
+* [NFT design CEP 47](https://github.com/casper-network/ceps/blob/cep46_casper_nft_protocol/text/0047-casper-nft-protocol.md).
+* [NFT implementation](https://github.com/casper-ecosystem/casper-nft-cep47)
+* [NFT js client](https://github.com/casper-ecosystem/casper-cep47-js-client)
+* [JS SDK v2.4.0 available][https://github.com/casper-ecosystem/casper-js-sdk/releases/tag/2.4.0]
 * Casper course slides and recordings.
 
 #### Contract Runtime

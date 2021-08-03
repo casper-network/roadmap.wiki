@@ -38,7 +38,7 @@ Casper Network started on March 31th. Current [status on cspr.live](https://cspr
 Performance, hardening, and production engineering work.
 
 #### Consensus
-* [CEP: Specify criteria for automatic restart.](https://github.com/casper-network/casper-node/issues/1717).
+* [CEP: Specify criteria for automatic restart.](https://github.com/casper-network/casper-node/issues/1717)
 
 #### Node - Rust
 * Fast Sync

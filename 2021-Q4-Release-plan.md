@@ -10,7 +10,9 @@ The goal is to patch Mainnet with the fifth round of features:
 
 ## Timeline
 ### Upgrading the Testnet 
-- mid-Jan
+- mid-January
+### End of tests
+- end of December 
 ### Development work done 
 - mid-Decemeber
 

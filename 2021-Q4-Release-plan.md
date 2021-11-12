@@ -20,13 +20,14 @@ The goal is to patch Mainnet with the fifth round of features:
 ### P1 Features
 
 - Fast Sync
-- Linear Sync improvements
-- Make deploy signatures available to executing smart contract
 - Gas fee stabilization/refunds
-- CEP: Payment code rework
 - Auction contract improvements
+- Make deploy signatures available to execute smart contract
+- Linear Sync improvements
 - Chainspec values for EE testing
 - Archival strategy
+- CEP: Payment code rework
+
 
 ### P2 Features
 - Event stream enhancements

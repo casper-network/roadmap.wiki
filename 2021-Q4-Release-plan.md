@@ -6,10 +6,30 @@ Release 1.5.0 marks the fifth Mainnet major version upgrade of the Casper protoc
 
 This release will focus on Performance & Sustainability.  
 
-The goal is to patch Mainnet with the fourth round of sustainability features:
+The goal is to patch Mainnet with the fifth round of features:
+
+## Timeline
+### Upgrading the Testnet 
+- mid-Jan
+### Development work done 
+- mid-Decemeber
+
+
+### P1 Features
 
 - Fast Sync
-- NFT support
+- Linear Sync improvements
+- Make deploy signatures available to executing smart contract
+- Gas fee stabilization/refunds
+- CEP: Payment code rework
+- Auction contract improvements
+- Chainspec values for EE testing
+- Archival strategy
+
+### P2 Features
+- Event stream enhancements
+- Research on the leading solutions for wasm execution
+
 
 ## Detailed Overview
 
@@ -20,14 +40,10 @@ The goal is to patch Mainnet with the fourth round of sustainability features:
 ### Execution Engine
 - [Fast Sync](https://github.com/casper-network/roadmap/issues/16)
 - Account Unification (Design)
-- Tech Debt work
 
 ### Protocol
-- [Optimize Consensus memory usage](https://github.com/casper-network/roadmap/issues/12)
-- Finality signatures improvements
 
 ### SRE
-- Permissioned network performance measurement
 - Archival strategy
 
 ### Ecosystem

@@ -24,7 +24,7 @@ The goal is to patch Mainnet with the fifth round of features:
 - Auction contract improvements
 - Make deploy signatures available to execute smart contract
 - Linear Sync improvements
-- Chainspec values for EE testing
+- Chainspec values for EE testing / Update cargo-casper
 - Archival strategy
 - CEP: Payment code rework
 
